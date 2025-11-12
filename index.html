@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elegant To-Do Planner</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="todo-container">
+    <h1> To-Do Planner</h1>
+    <div class="datetime" id="dateTime"></div>
+
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Enter your task...">
+      <input type="date" id="dueDate">
+      <input type="time" id="dueTime">
+      <button id="addTaskBtn">Add Task</button>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <ul id="taskList"></ul>
+    <button class="reset-btn" id="resetBtn">🗑 Delete All Tasks</button>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
